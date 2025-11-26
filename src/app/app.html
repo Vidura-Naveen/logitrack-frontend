@@ -1,0 +1,23 @@
+<div class="dashboard-layout">
+  <aside class="sidebar">
+    <div class="logo">🚛 LogiTrack</div>
+    <nav>
+      <a routerLink="/dashboard" routerLinkActive="active">📊 Dashboard</a>
+      <a routerLink="/add-driver" routerLinkActive="active">➕ Add Driver</a>
+      <a routerLink="/vehicles" routerLinkActive="active">🚚 Fleet</a>
+      <a routerLink="/drivers" routerLinkActive="active">👮 Drivers</a>
+      <a routerLink="/reports" routerLinkActive="active">📄 Reports</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+    <header class="top-bar">
+      <h2>Welcome, Admin</h2>
+      <button class="logout-btn">Logout</button>
+    </header>
+    
+    <div class="page-container">
+      <router-outlet></router-outlet> 
+    </div>
+  </main>
+</div>
